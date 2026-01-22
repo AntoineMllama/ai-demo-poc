@@ -28,13 +28,13 @@ const { state } = useAI();
 
 <style scoped>
 .ai-overlay-container {
-  /* position: absolute; */
-  /* top: 0;
+  position: absolute;
+  top: 0;
   left: 0;
   width: 100%;
-  height: 100%; */
-  /*pointer-events: none; /* Let clicks pass through to the app */
-  /* z-index: 9999; */
+  height: 100%;
+  pointer-events: none; /* Let clicks pass through to the app */
+  z-index: 9999;
 }
 
 .highlight-box {
