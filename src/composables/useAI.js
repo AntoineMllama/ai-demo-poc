@@ -47,11 +47,16 @@ export function useAI() {
         const rect = targetEl.getBoundingClientRect();
         state.targetRect = {
           top: rect.top + window.scrollY,
+          bottom: rect.bottom,
           left: rect.left + window.scrollX,
+          right: rect.right,
           width: rect.width,
-          height: rect.height
+          height: rect.height,
+          x: rect.x,
+          y: rect.y
         };
         state.isActive = true;
+        console.log(rect)
       }
     } else if (response.type === 'chat')
       console.log(response.explanation)

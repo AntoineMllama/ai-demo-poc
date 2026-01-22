@@ -4,9 +4,13 @@
       class="highlight-box"
       :style="{
         top: state.targetRect.top + 'px',
+        bottom: state.targetRect.bottom + 'px',
         left: state.targetRect.left + 'px',
+        right: state.targetRect.right + 'px',
         width: state.targetRect.width + 'px',
-        height: state.targetRect.height + 'px'
+        height: state.targetRect.height + 'px',
+        x: state.targetRect.x + 'px',
+        y: state.targetRect.y + 'px'
       }"
     >
       <div class="ai-tooltip">
@@ -24,17 +28,17 @@ const { state } = useAI();
 
 <style scoped>
 .ai-overlay-container {
-  position: absolute;
-  top: 0;
+  /* position: absolute; */
+  /* top: 0;
   left: 0;
   width: 100%;
-  height: 100%;
-  pointer-events: none; /* Let clicks pass through to the app */
-  z-index: 9999;
+  height: 100%; */
+  /*pointer-events: none; /* Let clicks pass through to the app */
+  /* z-index: 9999; */
 }
 
 .highlight-box {
-  position: absolute;
+  position: fixed;
   border: 3px solid #ff0055;
   border-radius: 4px;
   box-shadow: 0 0 15px rgba(255, 0, 85, 0.5);
@@ -60,7 +64,7 @@ const { state } = useAI();
 }
 
 .arrow {
-  position: absolute;
+  position: fixed;
   top: -20px;
   color: #ff0055;
   font-size: 20px;
